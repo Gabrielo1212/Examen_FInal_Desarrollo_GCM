@@ -22,7 +22,7 @@ COPY public/ ./public/
 
 # Create a default folder for SQLite persistent storage inside the container
 # Operators should mount Render Persistent Disk to /data and set DB_PATH=/data/gcm_petrol.db
-RUN mkdir -p /data && chown -node:node /data
+RUN mkdir -p /data && chown node:node /data
 
 # Run as non-root user for security
 USER node
